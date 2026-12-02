@@ -60,4 +60,4 @@ Unesite opciju:
 
 
 **Dodatno nevezano za ispit:** JAR (Java ARchive) fajlovi. Pakovanje konzolne aplikacije u JAR fajl radi distribucije (**File -> Project Structure -> Artifacts -> JAR -> From modules with Dependencies**).
-Build JAR fajla (**Build -> Build Artifacts**). Pokretanje JAR fajla odnosno aplikacije iz konzole.
+Build JAR fajla (**Build -> Build Artifacts**). Pokretanje JAR fajla odnosno aplikacije iz konzole (**java -jar nazivfajla.jar**).
